@@ -125,12 +125,19 @@ https://browsersound.com/
 
 ### Marzo 30
 
-- Configuracion Parcel
+- Configuración Parcel
 - ADA
 - Lighthouse
 - CICD Github pages primera version
 
+
 ### Abril 6
+
+- Refinamiento de historias
+- Planear primer release y version
+- Revision de Milestones
+
+
 ### Abril 13
 ### Abril 20
 ### Abril 27 
