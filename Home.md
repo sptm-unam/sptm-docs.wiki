@@ -131,13 +131,17 @@ https://browsersound.com/
 - CICD Github pages primera version
 
 
-### Abril 6
+### Abril 6 <--
 
 - Refinamiento de historias
 - Planear primer release y version
 - Revision de Milestones
 - Creacion de una libraria y pruebas unitarias
 - Pruebas en HTML
+- Snapshots
+- E2E Testing, end to end testing
+- TDD Test driven development
+- Coverage
 
 ### Abril 13
 ### Abril 20
