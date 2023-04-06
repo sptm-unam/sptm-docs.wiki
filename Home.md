@@ -136,7 +136,8 @@ https://browsersound.com/
 - Refinamiento de historias
 - Planear primer release y version
 - Revision de Milestones
-
+- Creacion de una libraria y pruebas unitarias
+- Pruebas en HTML
 
 ### Abril 13
 ### Abril 20
