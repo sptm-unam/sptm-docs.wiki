@@ -1,5 +1,8 @@
 # SPTM
 
+Enlace al proyecto y lista de tareas que se estan trabajando
+[Proyecto](https://github.com/orgs/sptm-unam/projects/1)
+
 Documentación y tutoriales
 
 ## Ideas aplicaciones
