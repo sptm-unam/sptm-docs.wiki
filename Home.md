@@ -143,6 +143,7 @@ https://browsersound.com/
 - E2E Testing, end to end testing
 - TDD Test driven development
 - Coverage
+- Crear libreria para realizar el "parsing" para live coding, nuevo repositorio.
 
 ### Abril 13
 ### Abril 20
