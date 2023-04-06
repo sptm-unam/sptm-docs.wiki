@@ -125,6 +125,11 @@ https://browsersound.com/
 
 ### Marzo 30
 
+- Configuracion Parcel
+- ADA
+- Lighthouse
+- CICD Github pages primera version
+
 ### Abril 6
 ### Abril 13
 ### Abril 20
