@@ -135,9 +135,14 @@ https://browsersound.com/
 
 ## Abril
 
-### Abril 6 <--
+### Abril 6 
 
-- Refinamiento de historias
+- Descanso de semana santa.
+
+### Abril 13 <--
+
+- Refinamiento de historias.
+- Modulos en JS
 - Planear primer release y version
 - Revision de Milestones
 - Creacion de una libraria y pruebas unitarias
@@ -148,7 +153,6 @@ https://browsersound.com/
 - Coverage
 - Crear libreria para realizar el "parsing" para live coding, nuevo repositorio.
 
-### Abril 13
 ### Abril 20
 ### Abril 27 
 
