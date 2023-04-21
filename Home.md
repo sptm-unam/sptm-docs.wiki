@@ -154,6 +154,19 @@ https://browsersound.com/
 - Crear libreria para realizar el "parsing" para live coding, nuevo repositorio.
 
 ### Abril 20
+
+- Sintetizador aditivo
+   Frecuencia
+   Amplitud
+
+- Secuenciacion basica
+  Encedido y apagado de las ondas
+
+- Definir instrumentos referenciales
+
+- Secuenciador de eventos tipo jitlib
+- Buscar ejemplos de sintaxis y funcionalidad
+
 ### Abril 27 
 
 ## Mayo
