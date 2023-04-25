@@ -139,18 +139,12 @@ https://browsersound.com/
 
 - Descanso de semana santa.
 
-### Abril 13 <--
+### Abril 13
 
 - Refinamiento de historias.
 - Modulos en JS
-- Planear primer release y version
 - Revision de Milestones
-- Creacion de una libraria y pruebas unitarias
-- Pruebas en HTML
-- Snapshots
-- E2E Testing, end to end testing
-- TDD Test driven development
-- Coverage
+- Creacion de una libreria y pruebas unitarias
 - Crear libreria para realizar el "parsing" para live coding, nuevo repositorio.
 
 ### Abril 20
@@ -160,14 +154,24 @@ https://browsersound.com/
    Amplitud
 
 - Secuenciacion basica
-  Encedido y apagado de las ondas
+  Encendido y apagado de las ondas
 
 - Definir instrumentos referenciales
 
 - Secuenciador de eventos tipo jitlib
 - Buscar ejemplos de sintaxis y funcionalidad
 
-### Abril 27 
+### Abril 27 <--
+
+- Traducciones
+- Release 1 de la pagina
+- Libreria planear release 1
+- Planear primer release y version
+- Pruebas en HTML
+- Snapshots
+- E2E Testing, end to end testing
+- TDD Test driven development
+- Coverage
 
 ## Mayo
 
