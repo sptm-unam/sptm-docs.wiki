@@ -178,7 +178,7 @@ https://browsersound.com/
 ### Mayo 4
 
 - Live coding https://livecodingbook.toplap.org/
-
+- Play in time JS Audio: https://webaudioapi.com/book/Web_Audio_API_Boris_Smus_html/ch02.html
 ### Mayo 11
 ### Mayo 18
 ### Mayo 19
