@@ -187,6 +187,7 @@ https://browsersound.com/
 
 - Sesion de trabajo
 - Pair programming Audio JS secuencias
+- Revisar interacciones en tiempo real (https://github.com/dktr0/EspGrid) por redes
 
 ### Mayo 18
 ### Mayo 19
