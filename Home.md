@@ -161,7 +161,7 @@ https://browsersound.com/
 - Secuenciador de eventos tipo jitlib
 - Buscar ejemplos de sintaxis y funcionalidad
 
-### Abril 27 <--
+### Abril 27
 
 - Traducciones
 - Release 1 de la pagina
@@ -175,11 +175,19 @@ https://browsersound.com/
 
 ## Mayo
 
-### Mayo 4
+### Mayo 4 <--
 
+- Traducciones
+- Stash
+- Flujo de detection y correction de errores.
 - Live coding https://livecodingbook.toplap.org/
 - Play in time JS Audio: https://webaudioapi.com/book/Web_Audio_API_Boris_Smus_html/ch02.html
-### Mayo 11
+
+### Mayo 11 
+
+- Sesion de trabajo
+- Pair programming Audio JS secuencias
+
 ### Mayo 18
 ### Mayo 19
 ### Mayo 25
