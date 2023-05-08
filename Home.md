@@ -175,7 +175,7 @@ https://browsersound.com/
 
 ## Mayo
 
-### Mayo 4 <--
+### Mayo 4
 
 - Traducciones
 - Stash
@@ -183,8 +183,11 @@ https://browsersound.com/
 - Live coding https://livecodingbook.toplap.org/
 - Play in time JS Audio: https://webaudioapi.com/book/Web_Audio_API_Boris_Smus_html/ch02.html
 
-### Mayo 11 
+### Mayo 11  <-- 
 
+- Expresiones regulares
+- Lilypond Live
+- Estado de una aplicacion
 - Sesion de trabajo
 - Pair programming Audio JS secuencias
 - Revisar interacciones en tiempo real (https://github.com/dktr0/EspGrid) por redes
